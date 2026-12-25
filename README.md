@@ -76,9 +76,6 @@ The following accuracy scores were obtained in the notebook:
 | SVM | 77.92% |
 
 **Best Accuracy:** SVM – 77.92%
-
-*Note: Different train-test split ratios were used in the notebook, so these results are not a direct comparison under identical conditions.*
-
 ## Feature Importance
 
 Feature importance was also analyzed using the AdaBoost Classifier to understand which features contribute most to the model's predictions.
