@@ -76,6 +76,3 @@ The following accuracy scores were obtained in the notebook:
 | SVM | 77.92% |
 
 **Best Accuracy:** SVM – 77.92%
-## Feature Importance
-
-Feature importance was also analyzed using the AdaBoost Classifier to understand which features contribute most to the model's predictions.
